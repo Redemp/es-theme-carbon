@@ -1,9 +1,9 @@
 {
   "sourceCommit": "01490373475d1622e3fe90505cf294c0ad885976",
-  "testedPackageRevision": 7,
-  "testedPackageSha256": "4f248dff04e89a4b4edec6c908fbb448133a1b82f945c8a91f91c7ee2098147a",
+  "testedPackageRevision": 8,
+  "testedPackageSha256": "888376ca31755217082b2f208e29a940c391f52207fe6bb44195d5e6100a3f7a",
   "testedFromCleanExtractedZip": true,
-  "method": "Native v39 at 320x240 and 321x240 from the candidate ZIP. All seven help profiles, all ten game views, relocated Wi-Fi and menu background; icon foregrounds compared with R6.",
+  "method": "Focused native checks of the inactive game-row background fix: Basic, Detailed and Video; eight colour schemes; five row counts; selection movement and scrolling",
   "environment": "Batocera EmulationStation v39; Xvfb; llvmpipe; synthetic test entries and media",
   "userTesting": {
     "testedBy": "Redemp",
@@ -17,8 +17,8 @@
     "320x240",
     "321x240"
   ],
-  "configurations": 38,
-  "captures": 226,
+  "configurations": 18,
+  "captures": 108,
   "issues": [],
   "originalFiles": 2325,
   "originalArtworkUnchanged": true,
@@ -26,6 +26,17 @@
   "modifiedRuntimeFiles": 13,
   "addedRuntimeFiles": 30,
   "rootSvgFiles": 0,
+  "previousBaselineValidation": {
+    "revision": 7,
+    "configurations": 38,
+    "captures": 226
+  },
+  "rowBackgroundFix": {
+    "beforeSeamRows": [
+      136
+    ],
+    "afterSeamRows": []
+  },
   "screenshotNativeResolution": [
     320,
     240

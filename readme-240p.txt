@@ -1,4 +1,4 @@
-Carbon 240p additions - revision 7
+Carbon 240p additions - revision 8
 ================================
 
 Adds a dedicated 240p layout to Batocera's stock Carbon theme.
@@ -12,10 +12,10 @@ Extract the complete es-theme-carbon-240p folder into:
 
 Select es-theme-carbon-240p in EmulationStation's User Interface Settings.
 In Theme Configuration, the 240p option has two choices:
-  Automatic - activates at 320x240 and 321x240.
+  Automatic - activates at 320x240.
   Enabled   - forces the compact layout at the current resolution.
 
-Automatic keeps the original Carbon layouts at other resolutions.
+Automatic keeps the original Carbon layouts outside 240p.
 Changing the option does not change the display's video mode.
 Restart EmulationStation after replacing an installed copy.
 
@@ -32,6 +32,9 @@ when trying this revision for the first time.
 
 WHAT IS ADDED
 
+* Unselected game-list rows show Carbon's existing background. The
+  selected row keeps its highlight. This removes dark seams between
+  the row tiles without changing text size, spacing or scrolling.
 * Compact layouts for Basic, Detailed, Video, Grid, Game Carousel, Boxes,
   Carousel, Tiles, Icons and Content.
 * Layouts for every stock System View choice: Darkened, Horizontal,
@@ -90,7 +93,7 @@ CHECKING ON YOUR DISPLAY
 
 The included validation report records native frontend rendering checks.
 Those use a virtual display and synthetic media. Please also check the
-actual display at 320x240 or 321x240: overscan, text clarity, every System
+actual display at 320x240: overscan, text clarity, every System
 View you use, long system/game names, theme settings, manufacturer popup,
 and video previews. Different fonts, languages, frontend versions and
 display overscan may affect the result.

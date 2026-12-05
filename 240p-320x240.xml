@@ -692,14 +692,14 @@
             <path>./art/white.png</path>
             <pos>0 0</pos>
             <size>1 1</size>
-            <color>${backgroundColor}F0</color>
+            <color>${backgroundColor}00</color>
             <zIndex>1</zIndex>
             <roundCorners>3</roundCorners>
             <storyboard event="activate">
               <animation property="color" to="${selection240pColor}" />
             </storyboard>
             <storyboard event="deactivate">
-              <animation property="color" to="${backgroundColor}F0" />
+              <animation property="color" to="${backgroundColor}00" />
             </storyboard>
           </image>
           <text name="name">
@@ -773,14 +773,14 @@
             <path>./art/white.png</path>
             <pos>0 0</pos>
             <size>1 1</size>
-            <color>${backgroundColor}F0</color>
+            <color>${backgroundColor}00</color>
             <zIndex>1</zIndex>
             <roundCorners>3</roundCorners>
             <storyboard event="activate">
               <animation property="color" to="${selection240pColor}" />
             </storyboard>
             <storyboard event="deactivate">
-              <animation property="color" to="${backgroundColor}F0" />
+              <animation property="color" to="${backgroundColor}00" />
             </storyboard>
           </image>
           <text name="name">
@@ -915,14 +915,14 @@
             <path>./art/white.png</path>
             <pos>0 0</pos>
             <size>1 1</size>
-            <color>${backgroundColor}F0</color>
+            <color>${backgroundColor}00</color>
             <zIndex>1</zIndex>
             <roundCorners>3</roundCorners>
             <storyboard event="activate">
               <animation property="color" to="${selection240pColor}" />
             </storyboard>
             <storyboard event="deactivate">
-              <animation property="color" to="${backgroundColor}F0" />
+              <animation property="color" to="${backgroundColor}00" />
             </storyboard>
           </image>
           <text name="name">
