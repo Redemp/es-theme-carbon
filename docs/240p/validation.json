@@ -5,6 +5,14 @@
   "testedFromCleanExtractedZip": true,
   "method": "Native v39 at 320x240 and 321x240 from the candidate ZIP. All seven help profiles, all ten game views, relocated Wi-Fi and menu background; icon foregrounds compared with R6.",
   "environment": "Batocera EmulationStation v39; Xvfb; llvmpipe; synthetic test entries and media",
+  "userTesting": {
+    "testedBy": "Redemp",
+    "batoceraVersions": [
+      "v44",
+      "v45"
+    ],
+    "source": "Confirmed by Redemp"
+  },
   "resolutions": [
     "320x240",
     "321x240"
