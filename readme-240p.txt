@@ -1,9 +1,9 @@
-Carbon 240p additions - revision 8
+Carbon 240p additions - revision 9
 ================================
 
 Adds a dedicated 240p layout to Batocera's stock Carbon theme.
 Based on fabricecaruso/es-theme-carbon commit
-01490373475d1622e3fe90505cf294c0ad885976 (the supplied master ZIP).
+f58038ef7797d87904fea1ca2d8bdf5c52721a0b (including Color TV-Game artwork).
 
 INSTALLATION
 
@@ -32,6 +32,12 @@ when trying this revision for the first time.
 
 WHAT IS ADDED
 
+* Slightly smaller description text in the 240p metadata areas, with a
+  longer initial pause and slower vertical scrolling. Game names,
+  controls, menu text and normal-resolution metadata keep their sizes.
+* Grid and Boxes honour Show Video in boxes. It defaults to No, as in
+  stock Carbon. Icons, Tiles and Content honour Show Videos, which
+  defaults to Yes. Carousel retains its static artwork presentation.
 * Unselected game-list rows show Carbon's existing background. The
   selected row keeps its highlight. This removes dark seams between
   the row tiles without changing text size, spacing or scrolling.

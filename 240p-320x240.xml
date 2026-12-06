@@ -27,6 +27,7 @@
     <font240pMenuBody>0.066666667 / ${menu240pScale}</font240pMenuBody>
     <font240pMenuSmall>0.058333333 / ${menu240pScale}</font240pMenuSmall>
     <font240pStatus>0.0626 / ${font240pScale}</font240pStatus>
+    <font240pMetadata>0.05834 / ${font240pScale}</font240pMetadata>
     <font240pSystemHelp>0.05834 / ${font240pScale}</font240pSystemHelp>
     <font240pSystemHelp ifSubset="helpsystem:6buttons|8buttons">0.0542 / ${font240pScale}</font240pSystemHelp>
     <selection240pColor>${baseColor}</selection240pColor>
@@ -835,7 +836,7 @@
     </video>
     <text name="md_description">
       <fontPath>:/ubuntu_condensed.ttf</fontPath>
-      <fontSize>${font240pSmall}</fontSize>
+      <fontSize>${font240pMetadata}</fontSize>
       <color>FFFFFF</color>
       <glowSize>0</glowSize>
       <multiLine>false</multiLine>
@@ -858,8 +859,8 @@
       <multiLine>true</multiLine>
       <lineSpacing>1.05</lineSpacing>
       <autoScroll>vertical</autoScroll>
-      <autoScrollDelay>4500</autoScrollDelay>
-      <autoScrollSpeed>18</autoScrollSpeed>
+      <autoScrollDelay>5000</autoScrollDelay>
+      <autoScrollSpeed>28</autoScrollSpeed>
       <verticalAlignment>top</verticalAlignment>
       <storyboard />
       <storyboard event="open" />
@@ -977,7 +978,7 @@
     </video>
     <text name="md_description">
       <fontPath>:/ubuntu_condensed.ttf</fontPath>
-      <fontSize>${font240pSmall}</fontSize>
+      <fontSize>${font240pMetadata}</fontSize>
       <color>FFFFFF</color>
       <glowSize>0</glowSize>
       <multiLine>false</multiLine>
@@ -1000,8 +1001,8 @@
       <multiLine>true</multiLine>
       <lineSpacing>1.05</lineSpacing>
       <autoScroll>vertical</autoScroll>
-      <autoScrollDelay>4500</autoScrollDelay>
-      <autoScrollSpeed>18</autoScrollSpeed>
+      <autoScrollDelay>5000</autoScrollDelay>
+      <autoScrollSpeed>28</autoScrollSpeed>
       <verticalAlignment>top</verticalAlignment>
       <storyboard />
       <storyboard event="open" />
@@ -1145,7 +1146,7 @@
     </video>
     <text name="md_description">
       <fontPath>:/ubuntu_condensed.ttf</fontPath>
-      <fontSize>${font240pSmall}</fontSize>
+      <fontSize>${font240pMetadata}</fontSize>
       <color>FFFFFF</color>
       <glowSize>0</glowSize>
       <multiLine>false</multiLine>
@@ -1168,8 +1169,8 @@
       <multiLine>true</multiLine>
       <lineSpacing>1.05</lineSpacing>
       <autoScroll>vertical</autoScroll>
-      <autoScrollDelay>4500</autoScrollDelay>
-      <autoScrollSpeed>18</autoScrollSpeed>
+      <autoScrollDelay>5000</autoScrollDelay>
+      <autoScrollSpeed>28</autoScrollSpeed>
       <verticalAlignment>top</verticalAlignment>
       <storyboard />
       <storyboard event="open" />
@@ -1770,7 +1771,7 @@
           <text name="game-description">
             <text>{game:desc}</text>
             <fontPath>:/ubuntu_condensed.ttf</fontPath>
-            <fontSize>${font240pSmall}</fontSize>
+            <fontSize>${font240pMetadata}</fontSize>
             <color>FFFFFF</color>
             <glowSize>0</glowSize>
             <multiLine>false</multiLine>
@@ -1889,6 +1890,22 @@
               <linearSmooth>true</linearSmooth>
               <zIndex>3</zIndex>
             </image>
+            <video name="game-video" ifSubset="videoboxes:yes">
+              <path>{game:video}</path>
+              <pos>0.5 0.5</pos>
+              <origin>0.5 0.5</origin>
+              <maxSize>0.92 0.96</maxSize>
+              <visible>exists({game:video})</visible>
+              <enabled>false</enabled>
+              <audio>false</audio>
+              <zIndex>4</zIndex>
+              <storyboard event="activate">
+                <animation property="enabled" to="true" begin="1500" />
+              </storyboard>
+              <storyboard event="deactivate">
+                <animation property="enabled" to="false" />
+              </storyboard>
+            </video>
           </container>
           <text name="game-title">
             <text>{game:name}</text>
