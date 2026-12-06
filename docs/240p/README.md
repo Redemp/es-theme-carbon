@@ -51,4 +51,6 @@ The previous Revision 7 baseline had **38 configurations and 226 captures**, cov
 
 The fork is synchronized with upstream Carbon commit `f58038e`, including its Color TV-Game artwork. Static checks retained all 2,330 upstream files, preserved the original artwork bytes and verified the original XML semantics when 240p is inactive. The runtime patch modifies 13 existing XML files and adds 33 files. New help SVGs are under `art/buttons/`, Wi-Fi is under `art/icons/`, and menu artwork is under `art/`. No EmulationStation source changes are required.
 
+An additional deep review passed **64 native cases and 1,059 captures**: rapid and held navigation in every System View, missing/broken media and empty metadata in every game-list view, independent video toggles, manual 3×3 grids, automatic/manual activation boundaries, menus and status visibility. All 13 modified upstream XML files retained their original semantics outside 240p, all 124 literal asset references resolved, and the generator reproduced the published theme byte for byte. No further runtime changes were needed.
+
 See the [validation summary](validation.json).

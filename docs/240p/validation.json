@@ -79,5 +79,25 @@
     480
   ],
   "screenshotScaling": "2x nearest-neighbour",
-  "screenshotsUseBundledCarbonArtwork": true
+  "screenshotsUseBundledCarbonArtwork": true,
+  "additionalDeepReview": {
+    "configurations": 64,
+    "captures": 1059,
+    "issues": [],
+    "caseKinds": {
+      "motion": 20,
+      "edges": 10,
+      "toggle": 11,
+      "manual": 6,
+      "activation": 10,
+      "menu": 3,
+      "status": 4
+    },
+    "runtimeUnchanged": true,
+    "method": "Current packaged theme; independent video switches, rapid/held system navigation, media/metadata edge cases, manual grids, resolution boundaries, menus and status visibility",
+    "activationMethod": "Private marker inside the unchanged conditional 240p include; production files and resolution predicate unmodified",
+    "originalXmlSemanticsChecked": 13,
+    "literalAssetReferencesChecked": 124,
+    "generatorReproducesPublishedTheme": true
+  }
 }
